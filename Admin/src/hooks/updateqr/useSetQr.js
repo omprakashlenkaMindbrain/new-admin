@@ -17,7 +17,7 @@ export const useSetQr = () => {
       const formData = new FormData();
       formData.append("qr", file);
 
-      const response = await fetch("http://localhost:8030/admin/session/qr", {
+      const response = await fetch("https://api.mybmpl.com/api/admin/session/qr", {
         method: "POST",
         headers:{
           "Authorization":`Bearer ${accessToken}`,

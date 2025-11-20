@@ -1,7 +1,7 @@
 export const getAdmin = () => {
     const getAdminInfo = async (accesstoken) => {
         try {
-            const res = await fetch("http://localhost:8030/admin/sessions", {
+            const res = await fetch("https://api.mybmpl.com/api/admin/sessions", {
                 method: "GET",
                 headers: {
                     "Content-Type": "application/json",

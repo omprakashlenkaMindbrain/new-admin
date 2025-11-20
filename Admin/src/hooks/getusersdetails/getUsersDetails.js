@@ -12,7 +12,7 @@ export function useUsers(initialPage = 1, initialLimit = 10) {
     setLoadingUsers(true);
     setErrorUsers(null);
     try {
-      const res = await fetch(`http://localhost:8030/user/Alldetails?page=${page}&limit=${limitPerPage}`);
+      const res = await fetch(`https://api.mybmpl.com/api/user/Alldetails?page=${page}&limit=${limitPerPage}`);
       if (!res.ok) throw new Error(`Server error: ${res.status}`);
       const json = await res.json();
 

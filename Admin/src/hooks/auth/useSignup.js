@@ -5,13 +5,13 @@ export const useSignup = () => {
   const [error, setError] = useState(null);
   const [success, setSuccess] = useState(false);
 
-  const adminSignup = async (formdata) => {  // ✅ no destructuring
+  const adminSignup = async (formdata) => {  // no destructuring
     setLoading(true);
     setError(null);
     setSuccess(false);
 
     try {
-      const res = await fetch("http://localhost:8030/api/admin", {
+      const res = await fetch("https://api.mybmpl.com/api/admin", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formdata),

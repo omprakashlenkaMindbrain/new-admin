@@ -90,7 +90,7 @@ export default function Dashboard() {
   const updateKYC = async (id, status, reason) => {
     setLoadingUpdate(true);
     try {
-      const res = await fetch(`http://localhost:8030/admin/kyc/update/${id}`, {
+      const res = await fetch(`https://api.mybmpl.com/api/admin/kyc/update/${id}`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -442,7 +442,7 @@ function SubscriptionBadge({ plan, colors }) {
   );
 }
 
-function ReviewModal({ user, onClose, onUpdate, onDownload, loading, colors }) {
+function ReviewModal({ user, onClose, onUpdate, onDownload, loading }) {
   const [reason, setReason] = useState("");
   const allDocs = [
     { label: "Aadhaar Card", url: user.kycDocs?.adhara_img },

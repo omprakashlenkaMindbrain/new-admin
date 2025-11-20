@@ -19,7 +19,7 @@ export const useUpdateQr = () => {
       const formData = new FormData();
       formData.append("qr", file);
 
-      const res = await fetch("http://localhost:8030/admin/session/qr-edit", {
+      const res = await fetch("https://api.mybmpl.com/api/admin/session/qr-edit", {
         method: "PUT",
         headers:{
           "Authorization" :`Bearer ${accessToken}` ,
